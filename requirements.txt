@@ -1,0 +1,8 @@
+pandas
+openpyxl
+scikit-learn
+statsmodels
+prophet
+xgboost
+tensorflow
+flask
